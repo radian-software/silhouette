@@ -2,6 +2,7 @@ import os
 
 import flask
 import flask_talisman
+import github
 
 app = flask.Flask(__name__, template_folder=os.path.abspath("templates"))
 
