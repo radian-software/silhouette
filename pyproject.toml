@@ -8,7 +8,7 @@ authors = ["Radon Rosborough <radon.neon@gmail.com>"]
 python = "^3.9"
 PyGithub = "^1.55"
 Flask = "^2.0.1"
-gunicorn = "^20.1.0"
+gunicorn = "^22.0.0"
 flask-talisman = "^0.8.1"
 
 [tool.poetry.dev-dependencies]
