@@ -5,6 +5,8 @@ account using OAuth and then will show you silhouettes of code taken
 from your source repositories and ask you to identify which language
 it's written in.
 
+(Btw, I never finished this project.)
+
 ## Run locally
 
 ```sh
